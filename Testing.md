@@ -1,7 +1,9 @@
 **Connection testing:**
 
 When the website opens, a login window is visible. Logging in is done through the google system. After selecting the Sign up / Log in button, the google accounts window opens. 
+
 ![](file:///C:/Users/domin/Downloads/Prisijungimas_1.png)
+
 When you log in to your Google account, you are also connected to the website. If you are connecting for the first time, the site asks you to create a username.
 
 **Testing settings:**
