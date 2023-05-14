@@ -12,7 +12,17 @@ If you are connecting for the first time, the site asks you to create a username
 
 ![Nickname](https://github.com/klaidosHka/chatter-box/assets/128467597/9992275a-abf2-4a43-9035-889609251901)
 
-# **Testing settings:**
+# Two-way chat testing
+
+After selecting the interlocutor from the list, we can write him a personal message, add emotions from the emotion selection window, and we can also send low-resolution photo-type files. 
+
+![chatas](https://github.com/klaidosHka/chatter-box/assets/128467597/4b11e80c-283c-4d4c-b3e8-3977e031ce27)
+
+All this is reflected in the website window of the person we are writing to.
+
+![chatas_2](https://github.com/klaidosHka/chatter-box/assets/128467597/57a0147a-72bd-4876-acfc-a02e6d68324f)
+
+# Testing settings
 
 A test was done with editing and updating the phone number in the settings section. At the beginning, the account does not have any assigned phone number, so we see a blank window. 
 
