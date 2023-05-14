@@ -8,4 +8,4 @@ Tomas Sereika
 Mantas Morunovas
 Dominykas Masiulis
 
-Sukurti funkcionuojančią pokalbių platforma, kurioje naudotojai gali bendrauti tarpusavyje, vienas su vienu, bei grupėmis. Turėtu minimalius funkcionalumus, emoju langą, galimybę talpinti ir siųsti nuotraukas/paveikslėlius. Idėjos esmė gauti sistemą, kuri būtų panaši į jau egzistuojančias bendravimo platformas (discord, messenger ir kt.) tačiau būtų sukurta mūsų darbu.
+Sukurti funkcionuojančią pokalbių platformą, kurioje naudotojai gali bendrauti tarpusavyje, vienas su vienu, bei grupėse. Turėtų minimalius funkcionalumus, emoji langą, galimybę talpinti ir siųsti nuotraukas/paveikslėlius. Idėjos esmė gauti sistemą, kuri būtų panaši į jau egzistuojančias bendravimo platformas (discord, messenger ir kt.) tačiau būtų sukurta mūsų darbu.
