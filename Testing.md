@@ -1,6 +1,6 @@
 # Connection testing
 
-When the website opens, a login window is visible. Logging in is done through the google system. After selecting the Sign up / Log in button, the google accounts window opens. 
+When the website opens, a login window is visible. Logging in is done through the Google system. After selecting the Sign up / Log in button, the Google accounts window opens. 
 
 ![Prisijungimas_1](https://github.com/klaidosHka/chatter-box/assets/128467597/da27ca30-d6fe-42e2-985f-ae03a1b6bd93)
 
@@ -14,7 +14,7 @@ If you are connecting for the first time, the site asks you to create a username
 
 # Two-way chat testing
 
-After selecting the interlocutor from the list, we can write him a personal message, add emotions from the emotion selection window, and we can also send low-resolution photo-type files. 
+After selecting a user from the list, we can write him a personal message, add emotions from the emotion selection window, and we can also send low-resolution photo-type files. 
 
 ![chatas](https://github.com/klaidosHka/chatter-box/assets/128467597/4b11e80c-283c-4d4c-b3e8-3977e031ce27)
 
