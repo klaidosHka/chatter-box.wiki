@@ -1,4 +1,4 @@
-## Connection testing
+# Connection testing
 
 When the website opens, a login window is visible. Logging in is done through the google system. After selecting the Sign up / Log in button, the google accounts window opens. 
 
