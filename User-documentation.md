@@ -42,6 +42,8 @@ We see the name of the group changed.
 
 ![grupe_5](https://github.com/klaidosHka/chatter-box/assets/128467597/4add076a-8db2-465a-8647-3381bf656319)
 
+Only the owner of the group can remove the group and change its name, the guest can only leave the group.
+
 # Search bar
 
 We can perform a search by entering the desired username or its part in the search window, we see possible matches.
