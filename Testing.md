@@ -1,4 +1,4 @@
-**Connection testing:**
+# **Connection testing:**
 
 When the website opens, a login window is visible. Logging in is done through the google system. After selecting the Sign up / Log in button, the google accounts window opens. 
 
@@ -12,12 +12,13 @@ If you are connecting for the first time, the site asks you to create a username
 
 ![Nickname](https://github.com/klaidosHka/chatter-box/assets/128467597/9992275a-abf2-4a43-9035-889609251901)
 
-**Testing settings:**
+# **Testing settings:**
 
 A test was done with editing and updating the phone number in the settings section. At the beginning, the account does not have any assigned phone number, so we see a blank window. 
 
 ![nustatymai](https://github.com/klaidosHka/chatter-box/assets/128467597/959d1fcb-3272-4b68-b3fa-b1bf0e1d981c)
 
 We enter it, after restarting the site/or restarting the server, the data was not lost. We can also perform the phone number editing function.
+
 ![nustatymai_2](https://github.com/klaidosHka/chatter-box/assets/128467597/a4eced6c-fd14-4b5d-908a-215cd98bc5ab)
 
