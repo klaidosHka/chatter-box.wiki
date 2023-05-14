@@ -22,7 +22,7 @@ All this is reflected in the website window of the person we are writing to.
 
 ![chatas_3](https://github.com/klaidosHka/chatter-box/assets/128467597/6be19082-9035-455c-8f0d-a8a76111c8d3)
 
-# Group Chat testing
+# Group chat testing
 
 Pressing the button in the corner of the main window opens the group messaging menu. In it, we can join already existing groups or create a new one.
 
