@@ -20,7 +20,7 @@ After selecting the interlocutor from the list, we can write him a personal mess
 
 All this is reflected in the website window of the person we are writing to.
 
-![chatas_2](https://github.com/klaidosHka/chatter-box/assets/128467597/57a0147a-72bd-4876-acfc-a02e6d68324f)
+![chatas_3](https://github.com/klaidosHka/chatter-box/assets/128467597/6be19082-9035-455c-8f0d-a8a76111c8d3)
 
 # Testing settings
 
