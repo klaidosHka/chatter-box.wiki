@@ -1,6 +1,6 @@
 Welcome to the chatter-box wiki!
 
-### ## Chatter-box
+# Chatter-box
 
 Team members:
 Klaidas Ūsas
