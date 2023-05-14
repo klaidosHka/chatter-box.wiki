@@ -40,6 +40,10 @@ By pressing the group settings button, we can edit the group name or delete the 
 
 ![grupe_4](https://github.com/klaidosHka/chatter-box/assets/128467597/4383f9dd-f77a-4e5b-a6e4-56e98044ebfb)
 
+We see the name of the group changed.
+
+![grupe_5](https://github.com/klaidosHka/chatter-box/assets/128467597/4add076a-8db2-465a-8647-3381bf656319)
+
 # Search testing
 
 We can perform a search by entering the desired username or its part in the search window, we see possible matches.
