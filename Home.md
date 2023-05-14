@@ -8,4 +8,4 @@ Tomas Sereika
 Mantas Morunovas
 Dominykas Masiulis
 
-Sukurti funkcionuojančią pokalbių platformą, kurioje naudotojai gali bendrauti tarpusavyje, vienas su vienu, bei grupėse. Turėtų minimalius funkcionalumus, emoji langą, galimybę talpinti ir siųsti nuotraukas/paveikslėlius. Idėjos esmė gauti sistemą, kuri būtų panaši į jau egzistuojančias bendravimo platformas (discord, messenger ir kt.) tačiau būtų sukurta mūsų darbu.
+Create a functional chat platform, in which users could communicate with each other, either in a private chat or in a group chat with more than 2 people. It should have minimal functionality, emoji window, an option to store and send pictures. The point of the idea is to get a system that would be similar to already existing communication platforms like Discord, Messenger and others, but would be made by us with our own work put in.
