@@ -1,4 +1,4 @@
-Login
+# Login
 
 When the website opens, a login window is visible. Logging in is done through the google system. After selecting the Sign up / Log in button, the google accounts window opens. 
 
@@ -54,7 +54,7 @@ Selecting the settings button takes you to settings. There you can update your p
 
 ![nustatymai](https://github.com/klaidosHka/chatter-box/assets/128467597/959d1fcb-3272-4b68-b3fa-b1bf0e1d981c)
 
-# Settings
+# LogOut
 
 You can also log out by selecting the button in the upper right corner. You just need to press Log out and confirm your action again.
 
