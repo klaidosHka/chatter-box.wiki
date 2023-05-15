@@ -1,5 +1,3 @@
-Welcome to the ChatterBox wiki.
-
 # 💬 Chatter-box
 
 **👨‍💻 Team members**
