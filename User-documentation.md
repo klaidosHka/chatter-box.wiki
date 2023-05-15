@@ -1,4 +1,4 @@
-# Login
+# 🚪 Login
 
 When the website opens, a login window is visible. Logging in is done through the google system. After selecting the Sign up / Log in button, the google accounts window opens. 
 
@@ -14,13 +14,13 @@ If you are connecting for the first time, the site asks you to create a username
 
 If you have already connected before, there will be no username step. **Congratulations, you are already logged in!**
 
-# Chatting
+# 💬 Chatting
 
 If you want to correspond, you just need to choose the user with whom you want to do it. If you want to correspond in a group - about it in the next point. You can use emojis from their selection window, and send photos (low resolution)!
 
 ![chatas](https://github.com/klaidosHka/chatter-box/assets/128467597/4b11e80c-283c-4d4c-b3e8-3977e031ce27)
 
-# Group Chat
+# 🫂 Group Chat
 
 Pressing the button in the corner of the main window opens the group messaging menu. In it, we can join already existing groups or create a new one.
 
@@ -44,19 +44,19 @@ We see the name of the group changed.
 
 Only the owner of the group can remove the group and change its name, the guest can only leave the group.
 
-# Search bar
+# 🔍 Search bar
 
 We can perform a search by entering the desired username or its part in the search window, we see possible matches.
 
 ![paieška](https://github.com/klaidosHka/chatter-box/assets/128467597/92a04bcb-9ad6-4ce4-a8ce-2aa0b8f7a20d)
 
-# Settings
+# ⚙️ Settings
 
 Selecting the settings button takes you to settings. There you can update your phone number, email mail, choose two-step authentication and delete your account.
 
 ![nustatymai](https://github.com/klaidosHka/chatter-box/assets/128467597/959d1fcb-3272-4b68-b3fa-b1bf0e1d981c)
 
-# LogOut
+# 🙋‍♂️ Log out
 
 You can also log out by selecting the button in the upper right corner. You just need to press Log out and confirm your action again.
 
