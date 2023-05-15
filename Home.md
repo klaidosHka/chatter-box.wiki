@@ -19,7 +19,7 @@ The whole application is website based and by default it is written in **english
 * Launch the application either in localhost or in dedicated server
 * Go to the responsible server's ip
 * Sign in with Google
-* Start chatting.
+* Start chatting
 
 # ❓ How to switch between chats
 > Direct chatting is not limited, every user is being shown in the users list, no matter what, and it is possible to switch the context to another user just by clicking another user's list entry.
