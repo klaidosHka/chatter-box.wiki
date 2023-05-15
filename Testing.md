@@ -1,4 +1,4 @@
-# Connection testing
+# 🪢 Connection testing
 
 When the website opens, a login window is visible. Logging in is done through the Google system. After selecting the Sign up / Log in button, the Google accounts window opens. 
 
@@ -12,7 +12,7 @@ If you are connecting for the first time, the site asks you to create a username
 
 ![Nickname](https://github.com/klaidosHka/chatter-box/assets/128467597/9992275a-abf2-4a43-9035-889609251901)
 
-# Two-way chat testing
+# 💬 Two-way chat testing
 
 After selecting a user from the list, we can write him a personal message, add emotions from the emotion selection window, and we can also send low-resolution photo-type files. 
 
@@ -22,7 +22,7 @@ All this is reflected in the website window of the person we are writing to.
 
 ![chatas_3](https://github.com/klaidosHka/chatter-box/assets/128467597/6be19082-9035-455c-8f0d-a8a76111c8d3)
 
-# Group chat testing
+# 🫂 Group chat testing
 
 Pressing the button in the corner of the main window opens the group messaging menu. In it, we can join already existing groups or create a new one.
 
@@ -46,13 +46,13 @@ We see the name of the group changed.
 
 Only the owner of the group can remove the group and change its name, the guest can only leave the group.
 
-# Search testing
+# 🔍 Search testing
 
 We can perform a search by entering the desired username or its part in the search window, we see possible matches.
 
 ![paieška](https://github.com/klaidosHka/chatter-box/assets/128467597/92a04bcb-9ad6-4ce4-a8ce-2aa0b8f7a20d)
 
-# Testing settings
+# ⚙️ Testing settings
 
 A test was done with editing and updating the phone number in the settings section. At the beginning, the account does not have any assigned phone number, so we see a blank window. 
 
